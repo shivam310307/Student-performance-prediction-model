@@ -3,10 +3,14 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
 ![Flask](https://img.shields.io/badge/Flask-3.0.0-green.svg)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.3.0-orange.svg)
+![Deployment Status](https://img.shields.io/badge/Vercel-Live%20Deployment-success.svg)
 ![Build Status](https://img.shields.io/badge/Tests-Passing-brightgreen.svg)
 ![License](https://img.shields.io/badge/License-MIT-purple.svg)
 
 An AI-powered web application and student growth companion that predicts academic performance, estimates target scores, and generates personalized daily study timetables, exam strategy guides, and 30-day preparation roadmaps.
+
+🌐 **Live Production Web App**:  
+👉 **[https://student-performance-prediction-mode-kappa.vercel.app](https://student-performance-prediction-mode-kappa.vercel.app)**
 
 ---
 
@@ -62,7 +66,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open your browser and navigate to:
+Open your browser and navigate to:  
 👉 **`http://localhost:5000`** or **`http://127.0.0.1:5000`**
 
 ### 3. Run Automated Unit Tests
@@ -73,11 +77,10 @@ python -m unittest discover -s tests
 
 ---
 
-## ☁️ Deployment
+## ☁️ Live Cloud Deployment
 
-This project is pre-configured for free cloud deployment on **Vercel** or **Render**:
-
-* **Vercel**: Pre-configured via `vercel.json` (`@vercel/python` serverless runner).
+* 🌐 **Vercel Live URL**: [https://student-performance-prediction-mode-kappa.vercel.app](https://student-performance-prediction-mode-kappa.vercel.app)
+* **Vercel Serverless**: Configured via `vercel.json` (`@vercel/python` serverless runner).
 * **Render**: Procfile configured with `gunicorn app:app`.
 
 ---
